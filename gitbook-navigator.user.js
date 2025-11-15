@@ -5,8 +5,8 @@
 // @description  按下 Ctrl + → 或 Ctrl + ← 在 GitBook.tw 切換頁面
 // @match        https://gitbook.tw/*
 // @icon	 https://www.google.com/s2/favicons?sz=64&domain=gitbook.tw
-// @updateURL    https://raw.githubusercontent.com/wayne-dev/tampermonkey-scripts/main/gitbook-navigator.user.js
-// @downloadURL  https://raw.githubusercontent.com/wayne-dev/tampermonkey-scripts/main/gitbook-navigator.user.js
+// @updateURL    https://raw.githubusercontent.com/ddbb-ddbb/tampermonkey-scripts/main/gitbook-navigator.user.js
+// @downloadURL  https://raw.githubusercontent.com/ddbb-ddbb/tampermonkey-scripts/main/gitbook-navigator.user.js
 // @grant        none
 // ==/UserScript==
 
